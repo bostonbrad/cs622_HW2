@@ -34,5 +34,9 @@ public class Search {
             }
             System.out.println("Count of matches: " + count);
         }
+        catch (IOException e) {
+            System.out.println("An error occurred while reading the file: " + e.getMessage());
+        }
+
     }
 }
